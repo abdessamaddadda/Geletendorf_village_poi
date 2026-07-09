@@ -1,0 +1,1865 @@
+{
+  "city": "Geltendorf",
+  "country": "Germany",
+  "source": "OpenStreetMap",
+  "generated_at": "2026-07-02T10:12:22.593Z",
+  "total_pois": 132,
+  "categories": {
+    "Food & Drink": 9,
+    "Retail": 11,
+    "Transport": 82,
+    "Healthcare": 2,
+    "Tourism": 18,
+    "Municipality": 10
+  },
+  "pois": [
+    {
+      "id": "node_443804429",
+      "name": "Bräustüberl Schloss Kaltenberg",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "address": "11, Schloßstraße, 82269, Geltendorf",
+      "phone": "+49 8193 6828",
+      "website": "https://www.schloss-kaltenberg-ritterschwemme.de/",
+      "opening_hours": "Th 10:00-20:00; Fr,Sa 11:30-23:00; Su 11:00-21:00",
+      "coordinates": {
+        "latitude": 48.1316676,
+        "longitude": 10.9938396
+      }
+    },
+    {
+      "id": "node_658940475",
+      "name": "Alter Wirt",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "address": "",
+      "phone": "",
+      "website": "https://www.alter-wirt-geltendorf.de",
+      "opening_hours": "Tu-Su 11:30-14:30,17:00-22:00",
+      "coordinates": {
+        "latitude": 48.1235378,
+        "longitude": 11.0262243
+      }
+    },
+    {
+      "id": "node_705255062",
+      "name": "Ritterschwemme zu Kaltenberg",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "address": "11, Schloßstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "http://www.ritterschwemme.de/",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1308294,
+        "longitude": 10.9920667
+      }
+    },
+    {
+      "id": "node_877273020",
+      "name": "Landgasthof Hief-Schmal",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1407899,
+        "longitude": 11.0190924
+      }
+    },
+    {
+      "id": "node_2992469765",
+      "name": "Röstwerk",
+      "category": "Food & Drink",
+      "subcategory": "Cafe",
+      "address": "67, Bahnhofstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Th, Fr 14:30-18:30; Sa 09:00-14:00",
+      "coordinates": {
+        "latitude": 48.1163545,
+        "longitude": 11.0320494
+      }
+    },
+    {
+      "id": "node_3368352822",
+      "name": "Alter Wirt",
+      "category": "Food & Drink",
+      "subcategory": "biergarten",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.123623,
+        "longitude": 11.0264123
+      }
+    },
+    {
+      "id": "node_3379603604",
+      "name": "KI Imbiss und Bäckerei",
+      "category": "Food & Drink",
+      "subcategory": "Fast Food",
+      "address": "6, Am Bahnhof, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.106211,
+        "longitude": 11.0376934
+      }
+    },
+    {
+      "id": "node_5440190589",
+      "name": "Die Dönerbude von Oz",
+      "category": "Food & Drink",
+      "subcategory": "Fast Food",
+      "address": "19, Am Bahnhof, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1064987,
+        "longitude": 11.0374623
+      }
+    },
+    {
+      "id": "node_9343735373",
+      "name": "Ritterschwemme zu Kaltenberg",
+      "category": "Food & Drink",
+      "subcategory": "biergarten",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1306079,
+        "longitude": 10.9919936
+      }
+    },
+    {
+      "id": "node_2398078005",
+      "name": "Ernsting's family",
+      "category": "Retail",
+      "subcategory": "Clothes",
+      "address": "5, Mühlweg, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo-Sa 09:00-20:00",
+      "coordinates": {
+        "latitude": 48.1223487,
+        "longitude": 10.9977464
+      }
+    },
+    {
+      "id": "node_2414365907",
+      "name": "Ihle",
+      "category": "Retail",
+      "subcategory": "bakery",
+      "address": "7, Mühlweg, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo-Sa 06:00-20:00; Su,PH 07:30-17:00",
+      "coordinates": {
+        "latitude": 48.1219057,
+        "longitude": 10.9971345
+      }
+    },
+    {
+      "id": "node_2992468223",
+      "name": "Ebner",
+      "category": "Retail",
+      "subcategory": "Electronics",
+      "address": "113a, Bahnhofstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo,Tu,Th 09:00-12:00,15:00-17:00; Fr 09:00-13:00",
+      "coordinates": {
+        "latitude": 48.1108214,
+        "longitude": 11.0364792
+      }
+    },
+    {
+      "id": "node_2992772449",
+      "name": "Drexler",
+      "category": "Retail",
+      "subcategory": "bakery",
+      "address": "",
+      "phone": "+49 8193 5502",
+      "website": "https://baeckerei-drexler.de/",
+      "opening_hours": "Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00",
+      "coordinates": {
+        "latitude": 48.120972,
+        "longitude": 11.0284892
+      }
+    },
+    {
+      "id": "node_2992772451",
+      "name": "Mohn Blüte",
+      "category": "Retail",
+      "subcategory": "florist",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Tu,Th,Fr 08:30-12:30, Tu-Fr 14:30-18:00, Sa 08:30-12:30, We 08:30-12:30",
+      "coordinates": {
+        "latitude": 48.1217065,
+        "longitude": 11.0287784
+      }
+    },
+    {
+      "id": "node_2992772452",
+      "name": "Nau",
+      "category": "Retail",
+      "subcategory": "bakery",
+      "address": "",
+      "phone": "+49 81 93 10 02",
+      "website": "https://baeckerei-nau.de/",
+      "opening_hours": "Mo,Fr,Sa 06:00-12:00; Su 08:00-11:00; We,Th 06:00-10:00; Tu off",
+      "coordinates": {
+        "latitude": 48.1215863,
+        "longitude": 11.0291336
+      }
+    },
+    {
+      "id": "node_3370449233",
+      "name": "HOF ART",
+      "category": "Retail",
+      "subcategory": "furniture",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1216602,
+        "longitude": 11.0271798
+      }
+    },
+    {
+      "id": "node_3379602837",
+      "name": "Ihle",
+      "category": "Retail",
+      "subcategory": "bakery",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo-Fr 06:00-19:00; Sa 07:00-19:00",
+      "coordinates": {
+        "latitude": 48.1066869,
+        "longitude": 11.0366951
+      }
+    },
+    {
+      "id": "node_3379602849",
+      "name": "EDEKA Leirer",
+      "category": "Retail",
+      "subcategory": "Supermarket",
+      "address": "136, Bahnhofstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00",
+      "coordinates": {
+        "latitude": 48.1066726,
+        "longitude": 11.0364484
+      }
+    },
+    {
+      "id": "way_506737321",
+      "name": "REWE",
+      "category": "Retail",
+      "subcategory": "Supermarket",
+      "address": "7, Mühlweg, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo-Sa 07:00-20:00",
+      "coordinates": {
+        "latitude": 48.1221582,
+        "longitude": 10.9970319
+      }
+    },
+    {
+      "id": "way_506737330",
+      "name": "Aldi Süd",
+      "category": "Retail",
+      "subcategory": "Supermarket",
+      "address": "3, Mühlweg, 82269, Geltendorf",
+      "phone": "",
+      "website": "https://filialen.aldi-sued.de/bayern/geltendorf/muehlweg-3",
+      "opening_hours": "Mo-Sa 08:00-20:00",
+      "coordinates": {
+        "latitude": 48.1223044,
+        "longitude": 10.998602
+      }
+    },
+    {
+      "id": "node_11298382",
+      "name": "Walleshausen",
+      "category": "Transport",
+      "subcategory": "Railway Station",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1502283,
+        "longitude": 10.9810455
+      }
+    },
+    {
+      "id": "node_96477849",
+      "name": "Geltendorf, Heuweg",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.109943,
+        "longitude": 11.0365723
+      }
+    },
+    {
+      "id": "node_96477866",
+      "name": "Geltendorf, Schulstraße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1154117,
+        "longitude": 11.0332348
+      }
+    },
+    {
+      "id": "node_96477894",
+      "name": "Geltendorf, Ortsmitte",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1216146,
+        "longitude": 11.0276682
+      }
+    },
+    {
+      "id": "node_290242900",
+      "name": "Kaltenberg, Ort",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1275896,
+        "longitude": 10.9989102
+      }
+    },
+    {
+      "id": "node_325147462",
+      "name": "Hausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.139379,
+        "longitude": 11.0192621
+      }
+    },
+    {
+      "id": "node_325148713",
+      "name": "Geltendorf, Hausener Straße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1265343,
+        "longitude": 11.0260984
+      }
+    },
+    {
+      "id": "node_325149658",
+      "name": "Geltendorf, Alter Wirt",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.123609,
+        "longitude": 11.0275667
+      }
+    },
+    {
+      "id": "node_325154417",
+      "name": "Kaltenberg, Schwabhauser Straße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1217456,
+        "longitude": 10.9997787
+      }
+    },
+    {
+      "id": "node_333207750",
+      "name": "Kaltenberg, Dürnaststraße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1222842,
+        "longitude": 10.9999783
+      }
+    },
+    {
+      "id": "node_848730746",
+      "name": "Bahnhof Geltendorf",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1064007,
+        "longitude": 11.0365001
+      }
+    },
+    {
+      "id": "node_848730755",
+      "name": "Bahnhof Geltendorf",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1062941,
+        "longitude": 11.0365239
+      }
+    },
+    {
+      "id": "node_1230563917",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1348084,
+        "longitude": 10.974833
+      }
+    },
+    {
+      "id": "node_1268848871",
+      "name": "Unfriedshausen Schulbus",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1400335,
+        "longitude": 10.9563858
+      }
+    },
+    {
+      "id": "node_2487955317",
+      "name": "Geltendorf",
+      "category": "Transport",
+      "subcategory": "Railway Station",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1060414,
+        "longitude": 11.0373735
+      }
+    },
+    {
+      "id": "node_2888192079",
+      "name": "Kaltenberg, Schwabhauser Straße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1218654,
+        "longitude": 11.0003962
+      }
+    },
+    {
+      "id": "node_5552872596",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.121975,
+        "longitude": 10.9985295
+      }
+    },
+    {
+      "id": "node_7397318692",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.125228,
+        "longitude": 11.0258371
+      }
+    },
+    {
+      "id": "node_7397318693",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1213714,
+        "longitude": 11.0290329
+      }
+    },
+    {
+      "id": "node_7397318694",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1209954,
+        "longitude": 11.028361
+      }
+    },
+    {
+      "id": "node_7397318695",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1215666,
+        "longitude": 11.0289377
+      }
+    },
+    {
+      "id": "node_9230691946",
+      "name": "Geltendorf, Alter Wirt",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1236939,
+        "longitude": 11.0275247
+      }
+    },
+    {
+      "id": "node_9230691947",
+      "name": "Geltendorf, Ortsmitte",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.121542,
+        "longitude": 11.027606
+      }
+    },
+    {
+      "id": "node_9230691949",
+      "name": "Geltendorf, Schulstraße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1153621,
+        "longitude": 11.0331132
+      }
+    },
+    {
+      "id": "node_9230691950",
+      "name": "Geltendorf, Heuweg",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1101256,
+        "longitude": 11.0366363
+      }
+    },
+    {
+      "id": "node_9323611726",
+      "name": "Geltendorf Jedelstetten",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1287548,
+        "longitude": 10.9714368
+      }
+    },
+    {
+      "id": "node_9323736136",
+      "name": "Kaltenberg Dürnaststraße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1227545,
+        "longitude": 10.9995127
+      }
+    },
+    {
+      "id": "node_9325090798",
+      "name": "Petzenhofen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1526382,
+        "longitude": 11.0011339
+      }
+    },
+    {
+      "id": "node_9325097926",
+      "name": "Geltendorf, Hausener Straße",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1265331,
+        "longitude": 11.0262899
+      }
+    },
+    {
+      "id": "node_9325143074",
+      "name": "Wabern",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1670151,
+        "longitude": 10.9748167
+      }
+    },
+    {
+      "id": "node_9325143075",
+      "name": "Wabern",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1665486,
+        "longitude": 10.9734764
+      }
+    },
+    {
+      "id": "node_9363872077",
+      "name": "Geltendorf, Im Eichenfeld",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1186868,
+        "longitude": 11.0298183
+      }
+    },
+    {
+      "id": "node_9363872078",
+      "name": "Geltendorf, Im Eichenfeld",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1186946,
+        "longitude": 11.0299178
+      }
+    },
+    {
+      "id": "node_9363872081",
+      "name": "Geltendorf, Höhenweg",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1125324,
+        "longitude": 11.0357037
+      }
+    },
+    {
+      "id": "node_9363872082",
+      "name": "Geltendorf, Höhenweg",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1129813,
+        "longitude": 11.0358306
+      }
+    },
+    {
+      "id": "node_9363872098",
+      "name": "Geltendorf, Neuer Friedhof",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1263188,
+        "longitude": 11.0325255
+      }
+    },
+    {
+      "id": "node_9363872099",
+      "name": "Geltendorf, Neuer Friedhof",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1262713,
+        "longitude": 11.0325792
+      }
+    },
+    {
+      "id": "node_10003638344",
+      "name": "Geltendorf, Alter Wirt",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1236265,
+        "longitude": 11.0266991
+      }
+    },
+    {
+      "id": "node_11065497285",
+      "name": "Kaltenberg Schloß",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1304793,
+        "longitude": 10.9907114
+      }
+    },
+    {
+      "id": "node_11944629325",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1061787,
+        "longitude": 11.0384921
+      }
+    },
+    {
+      "id": "node_12085002925",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1103795,
+        "longitude": 11.0363443
+      }
+    },
+    {
+      "id": "node_12162067794",
+      "name": "Walleshausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1511803,
+        "longitude": 10.978602
+      }
+    },
+    {
+      "id": "node_12162067796",
+      "name": "Walleshausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1510184,
+        "longitude": 10.9773025
+      }
+    },
+    {
+      "id": "node_12162235968",
+      "name": "Hausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1406222,
+        "longitude": 11.0193434
+      }
+    },
+    {
+      "id": "node_12162235972",
+      "name": "Geltendorf, Alter Wirt",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1236256,
+        "longitude": 11.026753
+      }
+    },
+    {
+      "id": "node_12163485104",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "24/7",
+      "coordinates": {
+        "latitude": 48.1275743,
+        "longitude": 10.9988976
+      }
+    },
+    {
+      "id": "node_13375150501",
+      "name": "Hausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1397747,
+        "longitude": 11.019836
+      }
+    },
+    {
+      "id": "node_13375150502",
+      "name": "Hausen",
+      "category": "Transport",
+      "subcategory": "Bus Stop",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1399053,
+        "longitude": 11.0200395
+      }
+    },
+    {
+      "id": "way_29432050",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.127104,
+        "longitude": 11.0331785
+      }
+    },
+    {
+      "id": "way_34393331",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1071139,
+        "longitude": 11.0346123
+      }
+    },
+    {
+      "id": "way_71321136",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1064337,
+        "longitude": 11.0349203
+      }
+    },
+    {
+      "id": "way_235778817",
+      "name": "Kaltenberger Ritterturnier Besucherparkplatz",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.130866,
+        "longitude": 10.9883277
+      }
+    },
+    {
+      "id": "way_235778818",
+      "name": "Kaltenberger Ritterturnier Besucherparkplatz",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1294211,
+        "longitude": 10.9896018
+      }
+    },
+    {
+      "id": "way_329709146",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1234245,
+        "longitude": 11.0263102
+      }
+    },
+    {
+      "id": "way_329709152",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1237908,
+        "longitude": 11.0264911
+      }
+    },
+    {
+      "id": "way_330066797",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1213631,
+        "longitude": 11.0287286
+      }
+    },
+    {
+      "id": "way_330237541",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1212137,
+        "longitude": 11.0284425
+      }
+    },
+    {
+      "id": "way_330237547",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1210071,
+        "longitude": 11.0287891
+      }
+    },
+    {
+      "id": "way_330884654",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063382,
+        "longitude": 11.0381048
+      }
+    },
+    {
+      "id": "way_330884657",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063223,
+        "longitude": 11.0383035
+      }
+    },
+    {
+      "id": "way_330925927",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1068223,
+        "longitude": 11.0364934
+      }
+    },
+    {
+      "id": "way_337342590",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063951,
+        "longitude": 11.0368911
+      }
+    },
+    {
+      "id": "way_476263744",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1499667,
+        "longitude": 10.9809167
+      }
+    },
+    {
+      "id": "way_476263745",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1498831,
+        "longitude": 10.981051
+      }
+    },
+    {
+      "id": "way_506737328",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1219536,
+        "longitude": 10.997884
+      }
+    },
+    {
+      "id": "way_682150311",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.118878,
+        "longitude": 11.0341541
+      }
+    },
+    {
+      "id": "way_746910525",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063646,
+        "longitude": 11.0370652
+      }
+    },
+    {
+      "id": "way_746910527",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063943,
+        "longitude": 11.0369547
+      }
+    },
+    {
+      "id": "way_757859952",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1066627,
+        "longitude": 11.0368051
+      }
+    },
+    {
+      "id": "way_817016271",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1271913,
+        "longitude": 11.0261543
+      }
+    },
+    {
+      "id": "way_889241170",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1063448,
+        "longitude": 11.0387861
+      }
+    },
+    {
+      "id": "way_1065077006",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "bicycle_parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1061777,
+        "longitude": 11.0385752
+      }
+    },
+    {
+      "id": "way_1123318723",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1177208,
+        "longitude": 11.0355722
+      }
+    },
+    {
+      "id": "way_1123318733",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1174154,
+        "longitude": 11.0347435
+      }
+    },
+    {
+      "id": "way_1123318734",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1172376,
+        "longitude": 11.0348662
+      }
+    },
+    {
+      "id": "way_1123318735",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1170989,
+        "longitude": 11.0349576
+      }
+    },
+    {
+      "id": "way_1150872608",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1064138,
+        "longitude": 11.03733
+      }
+    },
+    {
+      "id": "way_1304818648",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1103254,
+        "longitude": 11.0364229
+      }
+    },
+    {
+      "id": "way_1304822595",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.128061,
+        "longitude": 10.9947539
+      }
+    },
+    {
+      "id": "way_1310870267",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1508418,
+        "longitude": 10.9751728
+      }
+    },
+    {
+      "id": "way_1413837975",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1223148,
+        "longitude": 10.9972424
+      }
+    },
+    {
+      "id": "way_1413837977",
+      "name": "",
+      "category": "Transport",
+      "subcategory": "parking",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1224121,
+        "longitude": 10.9983251
+      }
+    },
+    {
+      "id": "node_1352855150",
+      "name": "Brunnen-Apotheke",
+      "category": "Healthcare",
+      "subcategory": "Pharmacy",
+      "address": "73, Bahnhofstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo,Tu,Th,Fr 08:30-12:30,14:30-18:30; Sa 08:30-12:30",
+      "coordinates": {
+        "latitude": 48.1155807,
+        "longitude": 11.0331471
+      }
+    },
+    {
+      "id": "node_2992468221",
+      "name": "Dr. Sachsse",
+      "category": "Healthcare",
+      "subcategory": "doctors",
+      "address": "73, Bahnhofstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo 08:00-12:00,14:00-17:00; Tu,Th 08:00-12:00,17:00-19:00; Fr 08:00-13:00; We off",
+      "coordinates": {
+        "latitude": 48.1157209,
+        "longitude": 11.0332511
+      }
+    },
+    {
+      "id": "node_322616429",
+      "name": "Russenberg",
+      "category": "Tourism",
+      "subcategory": "viewpoint",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1070781,
+        "longitude": 11.0470572
+      }
+    },
+    {
+      "id": "node_800192736",
+      "name": "Kaltenberger Ritterturnier",
+      "category": "Tourism",
+      "subcategory": "Attraction",
+      "address": "",
+      "phone": "",
+      "website": "https://www.ritterturnier.de/",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1305236,
+        "longitude": 10.9922413
+      }
+    },
+    {
+      "id": "node_9762149177",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "picnic_site",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1417628,
+        "longitude": 10.9887989
+      }
+    },
+    {
+      "id": "node_11451674061",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1281231,
+        "longitude": 10.971129
+      }
+    },
+    {
+      "id": "node_11451674062",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1287621,
+        "longitude": 10.9714139
+      }
+    },
+    {
+      "id": "node_11491035994",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1508353,
+        "longitude": 10.9843572
+      }
+    },
+    {
+      "id": "node_11491036032",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1508893,
+        "longitude": 10.9774318
+      }
+    },
+    {
+      "id": "node_11823860869",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1065417,
+        "longitude": 11.0367472
+      }
+    },
+    {
+      "id": "node_11853816633",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1270762,
+        "longitude": 10.9965293
+      }
+    },
+    {
+      "id": "node_11853816635",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1316033,
+        "longitude": 11.0051755
+      }
+    },
+    {
+      "id": "node_11853816636",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1316321,
+        "longitude": 11.0050715
+      }
+    },
+    {
+      "id": "node_11853816642",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1394598,
+        "longitude": 11.0195761
+      }
+    },
+    {
+      "id": "node_11853816644",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1396036,
+        "longitude": 11.0196745
+      }
+    },
+    {
+      "id": "node_11853816645",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1398716,
+        "longitude": 11.0197802
+      }
+    },
+    {
+      "id": "node_11853871788",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1328672,
+        "longitude": 11.0062996
+      }
+    },
+    {
+      "id": "node_11853871789",
+      "name": "",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.132767,
+        "longitude": 11.0064431
+      }
+    },
+    {
+      "id": "node_11944987150",
+      "name": "Information",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1060034,
+        "longitude": 11.0377535
+      }
+    },
+    {
+      "id": "node_11945001900",
+      "name": "Information",
+      "category": "Tourism",
+      "subcategory": "information",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1058783,
+        "longitude": 11.0377267
+      }
+    },
+    {
+      "id": "node_602460676",
+      "name": "Freiwillige Feuerwehr Walleshausen",
+      "category": "Municipality",
+      "subcategory": "fire_station",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1494819,
+        "longitude": 10.9801684
+      }
+    },
+    {
+      "id": "node_602467646",
+      "name": "Grundschule Walleshausen",
+      "category": "Municipality",
+      "subcategory": "School",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1512869,
+        "longitude": 10.9750325
+      }
+    },
+    {
+      "id": "node_7397445981",
+      "name": "Gemeinde Geltendorf",
+      "category": "Municipality",
+      "subcategory": "townhall",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1161849,
+        "longitude": 11.0342297
+      }
+    },
+    {
+      "id": "node_7397487779",
+      "name": "Grundschule Geltendorf",
+      "category": "Municipality",
+      "subcategory": "School",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1165806,
+        "longitude": 11.0346615
+      }
+    },
+    {
+      "id": "node_9365244989",
+      "name": "Postfiliale 534",
+      "category": "Municipality",
+      "subcategory": "post_office",
+      "address": "25, Bahnhofstraße",
+      "phone": "",
+      "website": "",
+      "opening_hours": "Mo 09:00-11:00, 14:00-18:00; Tu, We 14:00-18:00; Th 09:00-11:00, 14:00-18:00; Fr 14:00-18:00; Sa 09:00-12:30",
+      "coordinates": {
+        "latitude": 48.1208795,
+        "longitude": 11.0287993
+      }
+    },
+    {
+      "id": "way_54150629",
+      "name": "",
+      "category": "Municipality",
+      "subcategory": "fire_station",
+      "address": "4, Feuerhausstraße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1403966,
+        "longitude": 11.0163175
+      }
+    },
+    {
+      "id": "way_198659459",
+      "name": "Freiwillige Feuerwehr Kaltenberg",
+      "category": "Municipality",
+      "subcategory": "fire_station",
+      "address": "39, Walleshauser Straße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1293695,
+        "longitude": 10.9915595
+      }
+    },
+    {
+      "id": "way_295517268",
+      "name": "",
+      "category": "Municipality",
+      "subcategory": "School",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1162705,
+        "longitude": 11.0350668
+      }
+    },
+    {
+      "id": "way_295517269",
+      "name": "",
+      "category": "Municipality",
+      "subcategory": "School",
+      "address": "",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1165446,
+        "longitude": 11.0348572
+      }
+    },
+    {
+      "id": "way_682150313",
+      "name": "Freiwillige Feuerwehr Geltendorf",
+      "category": "Municipality",
+      "subcategory": "fire_station",
+      "address": "37, Türkenfelder Straße, 82269, Geltendorf",
+      "phone": "",
+      "website": "",
+      "opening_hours": "",
+      "coordinates": {
+        "latitude": 48.1187257,
+        "longitude": 11.0347532
+      }
+    }
+  ]
+}

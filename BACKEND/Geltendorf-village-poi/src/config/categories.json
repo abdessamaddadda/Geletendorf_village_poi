@@ -1,0 +1,94 @@
+{
+  "Food & Drink": {
+    "amenity": [
+      "restaurant",
+      "cafe",
+      "bar",
+      "fast_food",
+      "pub",
+      "biergarten",
+      "food_court",
+      "ice_cream"
+    ]
+  },
+
+  "Retail": {
+    "shop": [
+      "supermarket",
+      "convenience",
+      "bakery",
+      "butcher",
+      "clothes",
+      "shoes",
+      "electronics",
+      "mall",
+      "kiosk",
+      "greengrocer",
+      "florist",
+      "books",
+      "furniture",
+      "department_store"
+    ]
+  },
+
+  "Transport": {
+    "highway": [
+      "bus_stop"
+    ],
+    "railway": [
+      "station",
+      "halt",
+      "tram_stop"
+    ],
+    "aeroway": [
+      "aerodrome",
+      "terminal"
+    ],
+    "amenity": [
+      "parking",
+      "bicycle_parking"
+    ]
+  },
+
+  "Healthcare": {
+    "amenity": [
+      "hospital",
+      "clinic",
+      "doctors",
+      "dentist",
+      "pharmacy",
+      "veterinary"
+    ]
+  },
+
+  "Tourism": {
+    "tourism": [
+      "hotel",
+      "museum",
+      "attraction",
+      "guest_house",
+      "hostel",
+      "information",
+      "viewpoint",
+      "picnic_site"
+    ]
+  },
+
+  "Municipality": {
+    "amenity": [
+      "school",
+      "townhall",
+      "courthouse",
+      "police",
+      "fire_station",
+      "post_office",
+      "library"
+    ],
+    "office": [
+      "government"
+    ],
+    "boundary": [
+      "administrative"
+    ]
+  }
+}
